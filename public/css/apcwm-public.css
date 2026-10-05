@@ -1,0 +1,279 @@
+/**
+ * AP Casework Manager - client page styles.
+ *
+ * Self-contained and namespaced. No theme stylesheet is loaded on these pages,
+ * so everything the client sees is here. No web fonts: a system stack renders
+ * instantly and leaks nothing to a third party from a page holding a family's
+ * private details.
+ *
+ * Sized for reading rather than for density - the audience skews older, and a
+ * form filled in on a phone at a kitchen table is the normal case.
+ *
+ * @package APCWM_Casework_Manager
+ * @since   0.2.0
+ */
+
+:root {
+	--apcwm-accent: #2c5f5d;
+	--apcwm-ink: #1d2327;
+	--apcwm-muted: #55595c;
+	--apcwm-line: #d9d9d6;
+	--apcwm-paper: #fbfaf7;
+	--apcwm-card: #ffffff;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+.apcwm-body {
+	margin: 0;
+	padding: 0;
+	background: var(--apcwm-paper);
+	color: var(--apcwm-ink);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	font-size: 17px;
+	line-height: 1.6;
+}
+
+.apcwm-page {
+	max-width: 44rem;
+	margin: 0 auto;
+	padding: 1.5rem 1rem 4rem;
+}
+
+.apcwm-masthead {
+	padding: 1rem 0 1.5rem;
+	border-bottom: 3px solid var(--apcwm-accent);
+	margin-bottom: 2rem;
+}
+
+.apcwm-logo {
+	max-height: 64px;
+	max-width: 100%;
+	height: auto;
+}
+
+.apcwm-brandname {
+	font-size: 1.35rem;
+	font-weight: 700;
+	color: var(--apcwm-accent);
+}
+
+.apcwm-card {
+	background: var(--apcwm-card);
+	border: 1px solid var(--apcwm-line);
+	border-radius: 6px;
+	padding: 1.5rem;
+	margin-bottom: 1.5rem;
+}
+
+.apcwm-card--centred {
+	text-align: center;
+}
+
+.apcwm-card h1 {
+	margin: 0 0 0.75rem;
+	font-size: 1.6rem;
+	line-height: 1.3;
+	color: var(--apcwm-accent);
+}
+
+.apcwm-card h2 {
+	margin: 0 0 0.5rem;
+	font-size: 1.25rem;
+	color: var(--apcwm-accent);
+}
+
+.apcwm-lead {
+	margin: 0 0 0.75rem;
+	color: var(--apcwm-muted);
+}
+
+.apcwm-section__intro {
+	margin: 0 0 1.25rem;
+	color: var(--apcwm-muted);
+}
+
+.apcwm-field {
+	margin: 0 0 1.25rem;
+}
+
+.apcwm-field label,
+.apcwm-checklist legend,
+.apcwm-consent legend,
+.apcwm-person legend {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.35rem;
+}
+
+.apcwm-field input[type="text"],
+.apcwm-field input[type="email"],
+.apcwm-field input[type="tel"],
+.apcwm-field input[type="url"],
+.apcwm-field select,
+.apcwm-field textarea {
+	width: 100%;
+	padding: 0.65rem 0.7rem;
+	border: 1px solid #b9b9b4;
+	border-radius: 4px;
+	font: inherit;
+	color: inherit;
+	background: #fff;
+}
+
+.apcwm-field textarea {
+	resize: vertical;
+}
+
+.apcwm-field input:focus,
+.apcwm-field select:focus,
+.apcwm-field textarea:focus,
+.apcwm-button:focus,
+.apcwm-check input:focus {
+	outline: 3px solid var(--apcwm-accent);
+	outline-offset: 1px;
+}
+
+.apcwm-help {
+	display: block;
+	margin-top: 0.3rem;
+	font-size: 0.9rem;
+	color: var(--apcwm-muted);
+}
+
+.apcwm-required {
+	color: #a4342a;
+	margin-left: 0.15rem;
+}
+
+.apcwm-person,
+.apcwm-checklist,
+.apcwm-consent {
+	border: 1px solid var(--apcwm-line);
+	border-radius: 4px;
+	padding: 1rem 1.1rem 0.25rem;
+	margin: 0 0 1.25rem;
+}
+
+.apcwm-consent {
+	padding-bottom: 1rem;
+	background: #f6f9f8;
+}
+
+.apcwm-check {
+	display: flex;
+	gap: 0.6rem;
+	align-items: flex-start;
+	margin-bottom: 0.6rem;
+	font-weight: 400;
+}
+
+.apcwm-check input {
+	margin-top: 0.35rem;
+	width: 1.1rem;
+	height: 1.1rem;
+	flex: 0 0 auto;
+}
+
+.apcwm-uploaded ul {
+	margin: 0.25rem 0 1rem;
+	padding-left: 1.2rem;
+}
+
+.apcwm-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	align-items: center;
+}
+
+.apcwm-actions .apcwm-help {
+	flex: 1 1 100%;
+	margin-top: 0.25rem;
+}
+
+.apcwm-button {
+	display: inline-block;
+	padding: 0.7rem 1.4rem;
+	border: 2px solid var(--apcwm-accent);
+	border-radius: 4px;
+	background: var(--apcwm-accent);
+	color: #fff;
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.apcwm-button:hover {
+	filter: brightness(1.1);
+}
+
+.apcwm-button--quiet {
+	background: transparent;
+	color: var(--apcwm-accent);
+}
+
+.apcwm-alert {
+	padding: 0.9rem 1.1rem;
+	border-radius: 4px;
+	margin: 0 0 1.5rem;
+	border-left: 4px solid;
+}
+
+.apcwm-alert--error {
+	background: #fdf3f2;
+	border-color: #a4342a;
+	color: #7a2720;
+}
+
+.apcwm-alert--ok {
+	background: #f1f8f4;
+	border-color: #2c7a4b;
+	color: #1f5936;
+}
+
+.apcwm-pinform {
+	max-width: 14rem;
+	margin: 1.5rem auto 0;
+}
+
+.apcwm-pinform input {
+	width: 100%;
+	padding: 0.65rem;
+	font-size: 1.3rem;
+	letter-spacing: 0.3em;
+	text-align: center;
+	border: 1px solid #b9b9b4;
+	border-radius: 4px;
+	margin-bottom: 0.75rem;
+}
+
+.apcwm-footer {
+	margin-top: 2rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--apcwm-line);
+	font-size: 0.9rem;
+	color: var(--apcwm-muted);
+	text-align: center;
+}
+
+.apcwm-privacy {
+	font-style: italic;
+}
+
+@media (max-width: 480px) {
+	.apcwm-page {
+		padding: 1rem 0.75rem 3rem;
+	}
+
+	.apcwm-card {
+		padding: 1.1rem;
+	}
+
+	.apcwm-button {
+		width: 100%;
+		text-align: center;
+	}
+}

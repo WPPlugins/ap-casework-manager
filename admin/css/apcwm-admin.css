@@ -1,0 +1,95 @@
+/**
+ * AP Casework Manager - admin styles.
+ *
+ * Namespaced with .apcwm- throughout so nothing leaks into other admin screens.
+ * No remote fonts: the stack falls back to whatever the admin theme uses.
+ *
+ * @package APCWM_Casework_Manager
+ * @since   0.1.0
+ */
+
+.apcwm-wrap .apcwm-subtitle {
+	margin-top: -0.5em;
+	color: #50575e;
+}
+
+.apcwm-status-pill {
+	display: inline-block;
+	margin-left: 0.5em;
+	padding: 0.15em 0.7em;
+	border-radius: 1em;
+	background: #f0f0f1;
+	color: #2c3338;
+	font-size: 0.6em;
+	font-weight: 600;
+	vertical-align: middle;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.apcwm-mark {
+	display: inline-block;
+	margin-left: 0.5em;
+	padding: 0.1em 0.6em;
+	border-radius: 1em;
+	background: #fcf0e3;
+	color: #6b3a00;
+	font-size: 0.85em;
+	font-weight: 600;
+}
+
+.apcwm-capacity {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1em;
+	margin: 1.5em 0;
+}
+
+.apcwm-stat {
+	flex: 1 1 12em;
+	padding: 1em 1.2em;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #2271b1;
+	background: #fff;
+}
+
+.apcwm-stat__value {
+	display: block;
+	font-size: 1.8em;
+	font-weight: 600;
+	line-height: 1.2;
+	color: #1d2327;
+}
+
+.apcwm-stat__label {
+	display: block;
+	margin-top: 0.2em;
+	color: #50575e;
+}
+
+.apcwm-flags {
+	margin: 1.5em 0;
+	padding: 0.5em 1.2em 1em;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #dba617;
+	background: #fff;
+}
+
+.apcwm-flags ul {
+	margin: 0;
+	list-style: disc;
+	padding-left: 1.2em;
+}
+
+.apcwm-count {
+	color: #50575e;
+	font-weight: 400;
+}
+
+.apcwm-tab-panel {
+	margin-top: 1.5em;
+}
+
+.apcwm-tab-panel table.widefat {
+	margin-top: 0.5em;
+}

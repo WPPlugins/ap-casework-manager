@@ -1,0 +1,10 @@
+{
+    "name": "ancestorpress/ap-casework-manager",
+    "description": "AP Casework Manager WordPress Plugin",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {}
+}
