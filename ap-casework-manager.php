@@ -11,7 +11,7 @@
  * Plugin Name:       AP Casework Manager
  * Plugin URI:        https://www.ancestorpress.com/ap-casework-manager-wordpress-plugin/
  * Description:       Client casework for professional genealogists, on your own website: enquiries, client records with GDPR tools, a genealogy intake form sent as a private link, and secure uploads.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.2
  * Requires PHP:      8.0
  * Author:            AncestorPress
@@ -29,7 +29,7 @@ if ( !defined( 'ABSPATH' ) ) {
 /**
  * Current plugin version.
  */
-define( 'APCWM_VERSION', '1.0.0' );
+define( 'APCWM_VERSION', '1.0.1' );
 /**
  * Plugin directory path and URL constants.
  */

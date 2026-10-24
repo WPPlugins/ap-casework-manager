@@ -1,10 +1,10 @@
-=== AP Casework Manager ===
+=== AP Casework Manager – Client Management for Genealogists ===
 Contributors: ancestorpress
-Tags: genealogy, family history, client management, intake form, professional genealogist
+Tags: genealogy, family history, family tree, professional genealogist, client management
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -117,10 +117,14 @@ Privacy: https://ancestorpress.com/privacy-policy/
 
 == Credits ==
 
-* [Freemius WordPress SDK](https://github.com/Freemius/wordpress-sdk) - GPLv3; release 2.13.4 with a small local PHP 8 fix (marked 2.13.5), described in vendor/freemius/BWD-PATCH-NOTES.md.
+* [Freemius WordPress SDK](https://github.com/Freemius/wordpress-sdk) - GPLv3; release 2.13.5 with a small local PHP 8 fix, described in vendor/freemius/BWD-PATCH-NOTES.md.
 * The Pro edition also bundles [dompdf](https://github.com/dompdf/dompdf) (LGPL-2.1) with php-font-lib (LGPL-2.1-or-later), php-svg-lib (LGPL-3.0-or-later), masterminds/html5 and sabberworm/php-css-parser (both MIT), the DejaVu fonts (Bitstream Vera licence) and the [Libre Baskerville](https://github.com/impallari/Libre-Baskerville) font (SIL Open Font Licence 1.1). Each keeps its own licence file.
 
 == Changelog ==
+
+= 1.0.1 =
+
+* Updated Freemius SDK to the latest version.
 
 = 1.0.0 =
 
