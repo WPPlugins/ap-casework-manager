@@ -11,7 +11,7 @@
  * Plugin Name:       AP Casework Manager
  * Plugin URI:        https://www.ancestorpress.com/ap-casework-manager-wordpress-plugin/
  * Description:       Client casework for professional genealogists, on your own website: enquiries, client records with GDPR tools, a genealogy intake form sent as a private link, and secure uploads.
- * Version:           1.0.1
+ * Version:           1.1.0
  * Requires at least: 6.2
  * Requires PHP:      8.0
  * Author:            AncestorPress
@@ -29,7 +29,7 @@ if ( !defined( 'ABSPATH' ) ) {
 /**
  * Current plugin version.
  */
-define( 'APCWM_VERSION', '1.0.1' );
+define( 'APCWM_VERSION', '1.1.0' );
 /**
  * Plugin directory path and URL constants.
  */
@@ -115,6 +115,8 @@ if ( function_exists( 'apcwm_fs' ) ) {
     // that contains uninstall.php. Settings go; casework data goes only when
     // the practitioner has asked for it (spec-08 Section 14).
     apcwm_fs()->add_action( 'after_uninstall', array('APCWM_Deactivator', 'uninstall') );
+    // The review prompt's first-seen record and this plugin's own stored answers.
+    apcwm_fs()->add_action( 'after_uninstall', array('APCWM_Review_Prompt_Boot', 'uninstall') );
 }
 register_activation_hook( __FILE__, array('APCWM_Activator', 'activate') );
 register_deactivation_hook( __FILE__, array('APCWM_Deactivator', 'deactivate') );
@@ -131,3 +133,10 @@ APCWM_Microsite::init();
 // takes part in the module's newest-wins negotiation at plugins_loaded.
 require_once APCWM_PATH . 'includes/class-apcwm-support-copilot-boot.php';
 APCWM_Support_Copilot_Boot::register();
+// WordPress.org review prompt (the shared BWD module, vendored in
+// includes/review-prompt/), in both editions and identical in each, required here
+// at file scope so it takes part in the module's newest-wins negotiation at
+// plugins_loaded. It asks once the user has had a real success, and every answer
+// is stored, so a dismissed ask never comes back.
+require_once APCWM_PATH . 'includes/class-apcwm-review-prompt-boot.php';
+APCWM_Review_Prompt_Boot::register();

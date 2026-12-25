@@ -2,9 +2,9 @@
 Contributors: ancestorpress
 Tags: genealogy, family history, family tree, professional genealogist, client management
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -40,6 +40,15 @@ The free edition is not a trial: there is no limit on clients or engagements, an
 * GEDCOM deliverables with a living-people checklist, and family-share links that show relatives only what you choose.
 * A set number of questions after delivery, consultation offers, and follow-on engagements.
 * AI first drafts of a research plan built from your own methods, through the AI service you connect to WordPress - and a disclosure statement for every report.
+* Access for your own AI assistant, through an MCP connector, to read your cases and, if you allow it, update them - off until you turn it on, and never with your client's name or contact details from their record.
+
+= More from AncestorPress =
+
+* [AP Family Trees](https://wordpress.org/plugins/ap-family-trees/) - publish beautiful, interactive family trees on any page of your own site. Translated into 11 languages, including French, German and Spanish.
+
+= Free family history newsletter =
+
+Interested in genealogy? Our sister site, [Family History Zone](https://familyhistory.zone/subscribe/), has a free email newsletter with genealogy news, new record releases and research guides.
 
 == Installation ==
 
@@ -121,6 +130,11 @@ Privacy: https://ancestorpress.com/privacy-policy/
 * The Pro edition also bundles [dompdf](https://github.com/dompdf/dompdf) (LGPL-2.1) with php-font-lib (LGPL-2.1-or-later), php-svg-lib (LGPL-3.0-or-later), masterminds/html5 and sabberworm/php-css-parser (both MIT), the DejaVu fonts (Bitstream Vera licence) and the [Libre Baskerville](https://github.com/impallari/Libre-Baskerville) font (SIL Open Font Licence 1.1). Each keeps its own licence file.
 
 == Changelog ==
+
+= 1.1.0 =
+
+* New (Pro edition): connect your own AI assistant, such as Claude, to your casework through an MCP connector. Off until you turn it on under Casework > Settings, where you choose whether it can only read cases or also make changes. An engagement marked "Do not use AI on this engagement" is left out, and the AI Disclosure tab records when your assistant read or changed a case.
+* From time to time, on this plugin's own screens, you may be asked to review it on WordPress.org. You can dismiss it for good.
 
 = 1.0.1 =
 
